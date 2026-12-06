@@ -1388,3 +1388,28 @@ seller_scan_calc_any_sum - сумма по арифметическому выр
 │• color8
 │------ in any situation
 └─
+
+
+■ seller_scan_qr_body_top
+
+✠ details
+----- seller_scan_qr_body_top локализован в верхней части seller_scan_qr_body в качестве блока занимающего всю ширину seller_scan_qr_body и порядка 10% его высоты, представляет собой информатор описывающий назначение данного экрана, включает seller_scan_qr_body_top_label;
+------- seller_scan_qr_body_top_label - константный центрированный текстовый элемент следующего содержания: "сканирование";
+
+✠ color_states
+┌─
+│seller_scan_qr_body_top
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color2
+│------ in any situation
+└─
+┌─
+│seller_scan_qr_body_top_label
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color8
+│------ in any situation
+└─
