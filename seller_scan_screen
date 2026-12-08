@@ -1413,3 +1413,38 @@ seller_scan_calc_any_sum - сумма по арифметическому выр
 │• color8
 │------ in any situation
 └─
+
+
+■ seller_scan_qr_body_main
+
+✠ details
+- seller_scan_qr_body_main - локализован в центральной части seller_scan_qr_body содержащий основной контент, включает следующие компоненты:
+- seller_scan_qr_body_main_title;
+- seller_scan_qr_body_main_data (обладает двумя состояниями);
+- seller_scan_qr_body_main_code;
+- seller_scan_qr_body_main_text.
+
+✠ details
+------- seller_scan_qr_body_main_title - контейнер для заголовка seller_scan_qr_screen расположенный в верхней части seller_scan_qr_body_main;
+--------- seller_scan_qr_body_main_title_label - константный центрированный текстовый элемент с крупным шрифтом следующего содержания: "QR-код для оплаты";
+------- seller_scan_qr_body_main_code - является изображением QR-кода в формате SVG, размещается в центральной области экрана между seller_scan_qr_body_main_data и seller_scan_qr_body_main_text, занимая ~20-25% пространства viewport; 
+------- seller_scan_qr_body_main_text - константный текстовый элемент в качестве параграфа, располагающийся под seller_scan_qr_body_main_code с горизонтальным центрированием и обладающий следующим содержанием: "Чтобы оплатить покупку покупателю необходимо сканировать данное изображение с помощью камеры своего смартфона. Сканирование можно включить в банковском, либо другом финансовом приложении".
+
+✠ color_states
+┌─
+│seller_scan_qr_body_main
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color0
+│------ in any situation
+└─
+┌─
+│seller_scan_qr_body_main_title
+│seller_scan_qr_body_main_text
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color8
+│------ in any situation
+└─
