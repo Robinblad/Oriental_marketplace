@@ -1448,3 +1448,28 @@ seller_scan_calc_any_sum - сумма по арифметическому выр
 │• color8
 │------ in any situation
 └─
+
+
+■■■ seller_scan_qr_body_main_data
+
+seller_scan_qr_body_main_data - содержит информацию о плательщике и обладает 2 состояниями:
+- seller_scan_qr_body_main_data_ordered_state - операция с существующим ордером;
+- seller_scan_qr_body_main_data_direct_state - операция в рамках прямой продажи.
+
+■ ■ seller_scan_qr_body_main_data_ordered_state ■ ■
+
+✠ tables
+
+                                    codename:                             type:           designation:        location:   interaction:
+    │ │ ││└┬┬──[seller_scan_qr_body_main_data_ordered            ]  [section_lev4  ]                           [ ✜ ✜ ]      [ no  ]
+    │ │ ││ │└┬─[seller_scan_qr_body_main_data_ordered_name       ]  [section_lev5  ]                           [ 🡅 ✜ ]      [ no  ]
+    │ │ ││ │ └ [seller_scan_qr_body_main_data_ordered_name_value ]  [variable      ]  [ { string }      ]      [ ✜ ✜ ]      [ no  ]
+    │ │ ││ └─┬─[seller_scan_qr_body_main_data_ordered_phone      ]  [section_lev5  ]                           [ 🡇 ✜ ]      [ no  ]
+    │ │ ││   └ [seller_scan_qr_body_main_data_ordered_phone_value]  [variable      ]  [ { number }      ]      [ ✜ ✜ ]      [ no  ]
+
+✠ details
+--- seller_scan_qr_body_main_data_ordered - блок данных расположенный под seller_scan_qr_body_main_title, занимающий всю ширину родительского контейнера, включает seller_scan_qr_body_main_data_ordered_name и seller_scan_qr_body_main_data_ordered_phone;
+----- seller_scan_qr_body_main_data_ordered_name - контейнер для текстового элемента seller_scan_qr_body_main_data_ordered_name_value размещающийся в верхней части seller_scan_qr_body_main_data_ordered, занимающий все его пространство по горизонтали и 50% по вертикали;
+------- seller_scan_qr_body_main_data_ordered_name_value - переменная со строковым значением центрированная в seller_scan_qr_body_main_data_ordered_name, которая выводит фамилию и имя buyer по шаблону: "user_id_data_seller_level_orders_closed_id_client_name_secondname.user_id_data_seller_level_orders_closed_id_client_name_firstname", где user_id_data_seller_level_orders_closed_id_client_name_firstname представлена первой буквой;
+----- seller_scan_qr_body_main_data_ordered_phone - контейнер для текстового элемента seller_scan_qr_body_main_data_ordered_phone_value размещающийся в нижней части seller_scan_qr_body_main_data_ordered, занимающий все его пространство по горизонтали и 50% по вертикали;
+------- seller_scan_qr_body_main_data_ordered_phone_value - переменная с числовым значением центрированная в seller_scan_qr_body_main_data_ordered_phone, которая выводит user_id_data_seller_level_orders_closed_id_client_phone (телефон buyer).
