@@ -1473,3 +1473,22 @@ seller_scan_qr_body_main_data - содержит информацию о пла�
 ------- seller_scan_qr_body_main_data_ordered_name_value - переменная со строковым значением центрированная в seller_scan_qr_body_main_data_ordered_name, которая выводит фамилию и имя buyer по шаблону: "user_id_data_seller_level_orders_closed_id_client_name_secondname.user_id_data_seller_level_orders_closed_id_client_name_firstname", где user_id_data_seller_level_orders_closed_id_client_name_firstname представлена первой буквой;
 ----- seller_scan_qr_body_main_data_ordered_phone - контейнер для текстового элемента seller_scan_qr_body_main_data_ordered_phone_value размещающийся в нижней части seller_scan_qr_body_main_data_ordered, занимающий все его пространство по горизонтали и 50% по вертикали;
 ------- seller_scan_qr_body_main_data_ordered_phone_value - переменная с числовым значением центрированная в seller_scan_qr_body_main_data_ordered_phone, которая выводит user_id_data_seller_level_orders_closed_id_client_phone (телефон buyer).
+
+✠ color_states
+┌─
+│seller_scan_qr_body_main_data_ordered
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color0
+│------ in any situation
+└─
+┌─
+│seller_scan_qr_body_main_data_ordered_name_value
+│seller_scan_qr_body_main_data_ordered_phone_value
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color8
+│------ in any situation
+└─
