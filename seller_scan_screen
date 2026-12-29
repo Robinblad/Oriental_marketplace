@@ -1492,3 +1492,47 @@ seller_scan_qr_body_main_data - содержит информацию о пла�
 │• color8
 │------ in any situation
 └─
+
+
+■ ■ seller_scan_qr_body_main_data_direct_state ■ ■
+
+✠ tables
+
+                                       codename:                              type:           designation:         location:   interaction:
+    │ │ │ └┬┬──[seller_scan_qr_body_main_data_direct                  ]  [section_lev4  ]                           [ ✜ ✜ ]      [ no  ]
+    │ │ │  │└┬─[seller_scan_qr_body_main_data_direct_order            ]  [section_lev5  ]                           [ 🡅 ✜ ]      [ no  ]
+    │ │ │  │ └─[seller_scan_qr_body_main_data_direct_order_value      ]  [variable      ]  [ { number }      ]      [ ✜ ✜ ]      [ no  ]	
+    │ │ │  └┬──[seller_scan_qr_body_main_data_direct_formed           ]  [section_lev5  ]                           [ 🡇 ✜ ]      [ no  ]
+    │ │ │   └┬─[seller_scan_qr_body_main_data_direct_formed_value     ]  [section_lev6  ]                           [ ✜ ✜ ]      [ no  ]
+    │ │ │    ├ [seller_scan_qr_body_main_data_direct_formed_value_date]  [variable      ]  [ { number }      ]      [ ✜ 🡄 ]      [ no  ]
+    │ │ │    └ [seller_scan_qr_body_main_data_direct_formed_value_time]  [variable      ]  [ { number }      ]      [ ✜ 🡆 ]      [ no  ]
+
+
+✠ details
+--- seller_scan_qr_body_main_data_direct - блок данных расположенный под seller_scan_qr_body_main_title, занимающий всю ширину родительского контейнера, содержащий информацию по номеру и времени формирования ордера, включает компоненты seller_scan_qr_body_main_data_direct_order и seller_scan_qr_body_main_data_direct_formed;
+----- seller_scan_qr_body_main_data_direct_order - контейнер для текстового элемента seller_scan_qr_body_main_data_direct_order_value размещающийся в верхней части seller_scan_qr_body_main_data_direct, занимающий все его пространство по горизонтали и 50% по вертикали;
+------- seller_scan_qr_body_main_data_direct_order_value - переменная с числовым значением отображающая user_id_data_seller_level_orders_closed_id;
+----- seller_scan_qr_body_main_data_direct_formed - контейнер для текстового элемента seller_scan_qr_body_main_data_direct_formed_value размещающийся в нижней части seller_scan_qr_body_main_data_direct, занимающий все его пространство по горизонтали и 50% по вертикали;
+------- seller_scan_qr_body_main_data_direct_formed_value - выровненное по центру seller_scan_qr_body_main_data_direct_formed конкатенированное значение из 2 переменных seller_scan_qr_body_main_data_direct_formed_value_date и seller_scan_qr_body_main_data_direct_formed_value_time;
+--------- seller_scan_qr_body_main_data_direct_formed_value_date - переменная с числовым значением отображающая дату формирования ордера по шаблону "DD.MM.YY", размещается слева от seller_scan_qr_body_main_data_direct_formed_value_time;
+--------- seller_scan_qr_body_main_data_direct_formed_value_time - переменная с числовым значением отображающая время формирования ордера по шаблону "HH:MM", размещается справа от seller_scan_qr_body_main_data_direct_formed_value_date.
+
+✠ color_states
+┌─
+│seller_scan_qr_body_main_data_direct
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color0
+│------ in any situation
+└─
+┌─
+│seller_scan_qr_body_main_data_direct_order_value
+│seller_scan_qr_body_main_data_direct_formed_value_date
+│seller_scan_qr_body_main_data_direct_formed_value_time
+│---------------------------
+│⟪⟪ body ⟫⟫ 
+├────────
+│• color8
+│------ in any situation
+└─
